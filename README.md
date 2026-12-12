@@ -88,7 +88,7 @@
 
 <div align="center">
 
-![Stack](https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:326CE5&height=100&text=Stack&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=45)
+![Stack](https://capsule-render.vercel.app/api?type=venom&color=0:00ADD8,100:326CE5&height=100&text=Stack&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=45)
 
 </div>
 
@@ -100,22 +100,9 @@
 
 <div align="center">
 
-![Certifications](https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,100:003580&height=100&text=Certifications&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=45)
+![Stats](https://capsule-render.vercel.app/api?type=slice&color=0:0d0d0d,100:ff0000&height=80&text=Forensics%20of%20My%20Free%20Time&fontSize=22&fontColor=ffffff&animation=twinkling&fontAlignY=45)
 
 </div>
-
-
-</br>
-
-<div align="center">
-
-<img src="./assets/certs-honeycomb.svg" alt="Certifications honeycomb" />
-
-</div>
-
-</br>
-
-## Stats
 
 <div align="center">
 
@@ -126,7 +113,6 @@
 </br>
 
 <div align="center">
-
 <table border="0" align="center">
 <tr>
 <td>
@@ -150,7 +136,27 @@
 
 </br>
 
-## Projects
+<div align="center">
+
+![Certifications](https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,100:003580&height=100&text=Certifications&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=45&reversal=true)
+
+</div>
+
+</br>
+
+<div align="center">
+
+<img src="./assets/certs-honeycomb.svg" alt="Certifications honeycomb" />
+
+</div>
+
+</br>
+
+<div align="center">
+
+<img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" /><img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" /><img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" /><img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" /><img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" /><img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" /><img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" /><img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" /><img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" /><img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" /><img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" /><img src="./assets/animated-ferris.gif" width="60" border="0" alt="holy-crab" />
+
+</div>
 
 <div align="center"">
 <p> 👇 Check out the things I am working on 👇 </p>
